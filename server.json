@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.RLouw/company-registry-lookup",
+  "title": "UK & France company registry lookup",
+  "description": "Look up a UK or French company by name, number, or domain from official registers.",
+  "version": "0.1.2",
+  "websiteUrl": "https://apify.com/attentive_sunshine_2r9/company-registry-lookup",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=attentive_sunshine_2r9/company-registry-lookup",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token as a Bearer token (from Console \u2192 Settings \u2192 API & Integrations). The hosted MCP server also supports OAuth.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/RLouw/company-registry-lookup-mcp",
+    "source": "github",
+    "id": "1481126348"
+  }
+}
