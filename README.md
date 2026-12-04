@@ -1,5 +1,7 @@
 # UK & France company registry lookup
 
+<img src="logo.png" width="64" height="64" alt="Company registry lookup icon">
+
 Remote MCP metadata for looking up a company-level legal profile from the official UK Companies House Public Data API or the French API Recherche d'entreprises. You can pass a company name, official number (UK company number, SIREN, or SIRET), or domain.
 
 This covers the United Kingdom and France only. It returns company-level fields such as legal name, official number, status, type, dates, registered office, industry codes, previous names, source URL, and attribution. It does not return officers, PSCs, dirigeants, personal addresses, dates of birth, contacts, or filed documents. It is not a bulk dump of either register.
@@ -8,8 +10,9 @@ Ambiguous matches return candidates and are not charged. Failed and invalid look
 
 ## Links
 
-- [Apify Store listing](https://apify.com/attentive_sunshine_2r9/company-registry-lookup)
+- [Apify Store listing](https://apify.com/attentive_sunshine_2r9/company-registry-lookup) — the Actor is live now
 - Remote MCP endpoint: `https://mcp.apify.com/?tools=attentive_sunshine_2r9/company-registry-lookup`
+- Sibling Actor for open jobs: [Company job lookup](https://apify.com/attentive_sunshine_2r9/company-jobs-lookup)
 
 ## Authentication
 
