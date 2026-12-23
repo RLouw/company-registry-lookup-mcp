@@ -13,6 +13,8 @@ Ambiguous matches return candidates and are not charged. Failed and invalid look
 - [Apify Store listing](https://apify.com/attentive_sunshine_2r9/company-registry-lookup) — the Actor is live now
 - Remote MCP endpoint: `https://mcp.apify.com/?tools=attentive_sunshine_2r9/company-registry-lookup`
 - Sibling Actor for open jobs: [Company job lookup](https://apify.com/attentive_sunshine_2r9/company-jobs-lookup)
+- [Landing page for both MCP servers](https://company-data-mcp.vercel.app/)
+- [Glama listing](https://glama.ai/mcp/connectors/io.github.RLouw/company-registry-lookup)
 
 ## Authentication
 
